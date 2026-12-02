@@ -1,0 +1,10 @@
+{
+  "shopId": "athar",
+  "version": "1.3.1",
+  "url": "https://github.com/JawadAbuHalaweh/Athar-Updates/releases/download/athar-v1.3.1/Athar-Setup-1.3.1.exe",
+  "sha256": "a60bebc18194a8d452aca26087eafad71b4a2f87efb7d6dd14c9b2d38c191299",
+  "size": 52307125,
+  "notes": "إصلاحات محاسبية: دقة قيمة المخزون، المردودات الجزئية والتبديل، الجرد بتاريخ سابق، الشهر المقفل، أعمار الديون، الورديات، ولوحة التحكم.",
+  "releasedAt": "2026-12-02",
+  "signature": "Uvr9Qb8ziHNVZWQeswGKgOZYzBJQebic7Ll5w7CvoQvDLYCv4oUMXZrND/GUA6prc9EEV9ZkWOnYghNnmGrDsQ=="
+}
