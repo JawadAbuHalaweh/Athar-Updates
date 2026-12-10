@@ -1,10 +1,10 @@
 {
   "shopId": "athar",
-  "version": "1.5.1",
-  "url": "https://github.com/JawadAbuHalaweh/Athar-Updates/releases/download/athar-v1.5.1/Athar-Setup-1.5.1.exe",
-  "sha256": "2c0f27ce95cedbea9c050fc5619ce7a8ade6ade1e839e715e8f34c681c2dc041",
-  "size": 52432337,
-  "notes": "ترتيب البرنامج زي الصافي: القائمة مجموعات بنفس ترتيب الصافي، شريط علوي فيه المستخدم والتبديل والنسخة الاحتياطية والإعدادات، وأزرار على كل سطر بالجداول.",
+  "version": "1.5.2",
+  "url": "https://github.com/JawadAbuHalaweh/Athar-Updates/releases/download/athar-v1.5.2/Athar-Setup-1.5.2.exe",
+  "sha256": "4ea50721133f3fa7acae67604554d1def3129ef17509f4d278adae429cc6f278",
+  "size": 52369001,
+  "notes": "حذف الضريبة والعملاء والموردين والشيكات: البرنامج صار نقدي وأبسط",
   "releasedAt": "2026-12-10",
-  "signature": "o59oMG0PVvPeoZdgqQZuk5t8P/sUQ256F9MVvQ+ENYY6fe/I54KLp4SCITGmDowoguBp7EpEfba3i7UDY7N8+w=="
+  "signature": "WYU+7gjUb7TIDajeVP4QMz9ZSZIMPVOo99yvWH/+ZYndUiyBy80tQzsdWotuwdHsI1QTlEd+AvOlkAGTy8JHlw=="
 }
