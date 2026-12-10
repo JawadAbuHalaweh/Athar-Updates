@@ -1,10 +1,10 @@
 {
   "shopId": "athar",
-  "version": "1.4.0",
-  "url": "https://github.com/JawadAbuHalaweh/Athar-Updates/releases/download/athar-v1.4.0/Athar-Setup-1.4.0.exe",
-  "sha256": "d06a98f842e1f6d59b928450014ed3031e21f54bf91c076f0bc60be39a313cb5",
-  "size": 52369696,
-  "notes": "مطابقة الصافي: الدخول برقم سري، العملات، حجم الورق لكل مستند، مسح البيانات، وتحسينات بالأصناف والسندات والمردودات ولوحة المعلومات.",
-  "releasedAt": "2026-12-09",
-  "signature": "f3aZZqH9mVL0whOR4FIKDFFDMb8AVWMm64PuSyR0wPheRNPZsLveNCdUTWwJd+g72o/PhFT0ma64btda6MaXYQ=="
+  "version": "1.5.0",
+  "url": "https://github.com/JawadAbuHalaweh/Athar-Updates/releases/download/athar-v1.5.0/Athar-Setup-1.5.0.exe",
+  "sha256": "7add93128ef2d8e11ce176f132e84ff1c567d9b379a51de11d66f1c0f472838d",
+  "size": 52408301,
+  "notes": "ترتيب البرنامج زي الصافي: القائمة مجموعات بنفس ترتيب الصافي، شريط علوي فيه المستخدم والتبديل والنسخة الاحتياطية والإعدادات، وأزرار على كل سطر بالجداول.",
+  "releasedAt": "2026-12-10",
+  "signature": "n6QEJXOGGo1H02NfjbySHBHSbgWg4+eE8gJgaq7tdM93XcNOKXP8s0pWsu+CC6u0o2hZQngdvbNRrPBE89qDTA=="
 }
