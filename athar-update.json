@@ -1,10 +1,10 @@
 {
   "shopId": "athar",
-  "version": "1.5.2",
-  "url": "https://github.com/JawadAbuHalaweh/Athar-Updates/releases/download/athar-v1.5.2/Athar-Setup-1.5.2.exe",
-  "sha256": "4ea50721133f3fa7acae67604554d1def3129ef17509f4d278adae429cc6f278",
-  "size": 52369001,
-  "notes": "حذف الضريبة والعملاء والموردين والشيكات: البرنامج صار نقدي وأبسط",
-  "releasedAt": "2026-12-10",
-  "signature": "WYU+7gjUb7TIDajeVP4QMz9ZSZIMPVOo99yvWH/+ZYndUiyBy80tQzsdWotuwdHsI1QTlEd+AvOlkAGTy8JHlw=="
+  "version": "2.0.0",
+  "url": "https://github.com/JawadAbuHalaweh/Athar-Updates/releases/download/athar-v2.0.0/Athar-Setup-2.0.0.exe",
+  "sha256": "80ef61acca1cf9c70d0cca07709e495387168bccfbea38115f3e3acfa28ed387",
+  "size": 75149112,
+  "notes": "⚠⚠ انتبه: رح تروح بياناتك! احفظ نسخة منها قبل التحديث ⚠⚠\nبعد هذا التحديث يفتح البرنامج فاضي. الجملة اللي تحت «بياناتك لا تتأثر» ما بتنطبق على هذا التحديث.\nجهّز كود التفعيل، لأن البرنامج رح يطلبه مرة ثانية.\n\nأثر 2.0: برنامج جديد بالكامل بشكل أبسط وأسهل.",
+  "releasedAt": "2026-12-12",
+  "signature": "KieJbdwUIsnEbtr+XayyFHjn0XfCzR6HynizjIqIm0HBL5fBjBhL5X1EKIp1EYfzAUbbyd/F8bxeuszswd2uwg=="
 }
